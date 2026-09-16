@@ -61,11 +61,6 @@ I build libraries to automate and simplify development workflows:
 - [![gadignore](https://img.shields.io/badge/gadignore-CLI-blue?logo=github)](https://github.com/AlexDemure/gadignore) - CLI tool for quickly generating a .gitignore file for Python projects.
 - [![gadlint](https://img.shields.io/badge/gadlint-CLI-blue?logo=github)](https://github.com/AlexDemure/gadlint) - CLI tool that runs isort, ruff, mypy, and radon with built-in configurations.
 
-### 🐾 My Charity Project
-
-I’m developing [catjustin.com](https://catjustin.com), a personal web platform to support animal shelters.  
-I’m fully responsible for the entire lifecycle of the project — from system design and development to DevOps, testing, marketing, and promotion on social media.
-
 ### 👤 About Me
 
 - 👨‍💻 GitHub: [AlexDemure](https://github.com/AlexDemure)
