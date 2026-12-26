@@ -4,12 +4,6 @@
   🇷🇺 Based in Chelyabinsk, Russia · UTC +05:00
 </h2>
 
-[![gadsdlc · AI](https://img.shields.io/badge/gadsdlc-AI-8B5CF6?style=for-the-badge&logo=github&logoColor=white)](https://github.com/AlexDemure/gadsdlc)
-
-**Self-hosted · Open-source · No-code · AI Software Factory**
-
-Start a task in Happier on your phone. Continue in Orca, VS Code or Cursor on the same remote workspace. Configure AI agents with shared skills, review changes and approve GitLab releases.
-
 ### 🧰 Tech Stack
 
 <p align="left">
@@ -49,6 +43,7 @@ The repo includes a code generation tool to help speed up writing typical parts 
 
 I build libraries to automate and simplify development workflows:
 
+- [![gadsdlc](https://img.shields.io/badge/gadsdlc-AI-8B5CF6?logo=github)](https://github.com/AlexDemure/gadsdlc) - Self-hosted, open-source AI software factory with no-code workflows for Happier, Orca, VS Code and Cursor.
 - [![gadcodegenerator](https://img.shields.io/badge/gadcodegenerator-CLI-blue?logo=github)](https://github.com/AlexDemure/gadcodegenerator) - CLI tool to scaffold typical project structures for applications.
 - [![gadopenapiconverter](https://img.shields.io/badge/gadopenapiconverter-CLI-blue?logo=github)](https://github.com/AlexDemure/gadopenapiconverter) - CLI tool for generating HTTP clients from OpenAPI for inter-service communication.
 - [![gadpytestprofiler](https://img.shields.io/badge/gadpytestprofiler-Extension-lightgrey?logo=github)](https://github.com/AlexDemure/gadpytestprofiler) - A profiler for benchmarking queries, functions, and I/O/network performance, with pydantic.
