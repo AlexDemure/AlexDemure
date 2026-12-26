@@ -6,7 +6,9 @@
 
 [![gadsdlc · AI](https://img.shields.io/badge/gadsdlc-AI-8B5CF6?style=for-the-badge&logo=github&logoColor=white)](https://github.com/AlexDemure/gadsdlc)
 
-**Self-hosted AI software factory** for small teams. Start a task on your phone with Happier and pick it up in Orca, VS Code or Cursor using the same remote workspace. Shared agent skills, human code review and GitLab releases.
+**Self-hosted · Open-source · No-code · AI Software Factory**
+
+Start a task in Happier on your phone. Continue in Orca, VS Code or Cursor on the same remote workspace. Configure AI agents with shared skills, review changes and approve GitLab releases.
 
 ### 🧰 Tech Stack
 
